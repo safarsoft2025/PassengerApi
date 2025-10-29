@@ -1,4 +1,30 @@
-*.cs
-*.json
+# Build folders
 bin/
 obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+
+# Logs
+*.log
+
+# Publish output
+publish/
+*.Publish.xml
+
+# Environment files
+.env
+
+# OS generated files
+Thumbs.db
+.DS_Store
+# Ignore source code
+*.cs
+*.csproj
+*.sln
+bin/
+obj/
+*.user
+*.pdb
